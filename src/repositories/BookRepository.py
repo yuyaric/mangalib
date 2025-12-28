@@ -1,7 +1,7 @@
 import sqlite3
 
 from src.models.Book import Book
-db = '../repositories/mangalib.db'
+db = 'src/repositories/mangalib.db'
 
 def get_book_by_id(book_id : int) -> Book:
   """
