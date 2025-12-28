@@ -1,5 +1,5 @@
-from models.Book import Book
+from src.models.Book import Book
 
-class BookView:
-  def displayAuthor(self, book):
-    print(f"Author {book.author}")
+def display_author(author : str):
+  print(f"Author: {author}")
+
